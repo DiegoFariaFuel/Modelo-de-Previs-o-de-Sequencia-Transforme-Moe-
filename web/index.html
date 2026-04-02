@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bronca Predictor - Demo</title>
+  <link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Bronca Predictor</h1>
+    <p>Insira 5 IDs de gesto (0-60) separados por vírgula e clique em <strong>Prever</strong>.</p>
+
+    <form id="seq-form">
+      <label for="sequence">Sequência (ex.: 56,6,1,38,60)</label>
+      <input id="sequence" name="sequence" type="text" placeholder="56,6,1,38,60" required />
+      <div class="actions">
+        <button type="submit">Prever</button>
+        <button type="button" id="example">Usar exemplo</button>
+      </div>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2>Resultado</h2>
+      <div id="summary"></div>
+      <pre id="raw"></pre>
+    </section>
+
+    <footer>
+      <small>Servidor local: <code>/predict</code></small>
+    </footer>
+  </main>
+
+  <script src="/web/main.js"></script>
+</body>
+</html>
